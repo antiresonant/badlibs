@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:polar.pythonanywhere.com)",
+      "Bash(where:*)",
+      "Bash($env:PATH)",
+      "Bash(powershell:*)"
+    ]
+  }
+}
